@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="/style.css?v=fcd39a87">
+<link rel="stylesheet" href="/style.css?v=209f4fc3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Product","url":"https://robico.clevermate.kr/","image":"https://robico.clevermate.kr/img/og.jpg","name":"로비코(RoBico)","category":"코딩 교육 로봇","description":"언플러그드 코딩부터 앱, 블록 코딩, 파이썬까지 배우는 코딩 교육 로봇","brand":{"@type":"Brand","name":"RoBico"},"manufacturer":{"@type":"Organization","name":"주식회사 마르시스에듀","url":"https://www.marusysedu.com"},"weight":{"@type":"QuantitativeValue","value":105,"unitCode":"GRM"},"award":["Red Dot Award: Design Concept 2022","Vietedu Awards 2025 Best Teacher's Pick","Kids Judge Bett 2026 Best Supported Coding Tool"]}
 </script>
@@ -37,12 +37,22 @@
 <body>
 <header>
   <a class="logo" href="#top">RoBico</a>
-  <nav aria-label="페이지 메뉴">
+  <button class="mbtn" type="button" aria-label="메뉴" aria-expanded="false" aria-controls="menu"><span></span></button>
+  <nav id="menu" aria-label="페이지 메뉴">
     <a href="#features">특징</a><a href="#unplugged">언플러그드</a><a href="#cleverblocks">클레버블록</a><a href="#app">앱·코드</a><a href="#curriculum">커리큘럼</a><a href="#smartrobico">스마트 로비코</a><a href="#spec">사양</a><a href="#package">패키지</a><a href="https://library.clevermate.kr/">교육자료실</a>
   </nav>
   <div class="lang" role="navigation" aria-label="언어 선택"><a href="https://robico.clevermate.kr/" lang="ko" hreflang="ko" aria-label="한국어" aria-current=page>KO</a><a href="https://robico.clevermate.kr/en/" lang="en" hreflang="en" aria-label="English">EN</a><a href="https://robico.clevermate.kr/vn/" lang="vi" hreflang="vi" aria-label="Tiếng Việt">VI</a></div>
   <a class="wiki" href="https://marusysedu.gitbook.io/robico-wiki">로비코 위키</a>
 </header>
+<script>
+(function(){var h=document.querySelector('header'),b=h.querySelector('.mbtn'),n=document.getElementById('menu');
+function s(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+h.classList.add('js');b.addEventListener('click',function(){s(!h.classList.contains('open'))});
+n.addEventListener('click',function(e){if(e.target.closest('a'))s(false)});
+document.addEventListener('click',function(e){if(!h.contains(e.target))s(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){s(false);b.focus()}});
+})();
+</script>
 
 <main id="top">
 <section class="hero">

@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="/style.css?v=fcd39a87">
+<link rel="stylesheet" href="/style.css?v=209f4fc3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Product","url":"https://robico.clevermate.kr/en/","image":"https://robico.clevermate.kr/img/og.jpg","name":"RoBico","category":"Educational coding robot","description":"RoBico is a coding robot made in Korea by MARUSYSedu. Children start screen-free at age 3 with lines and stickers, then grow into app coding, block coding and Python.","brand":{"@type":"Brand","name":"RoBico"},"manufacturer":{"@type":"Organization","name":"MARUSYSedu, Inc.","url":"https://www.marusysedu.com"},"weight":{"@type":"QuantitativeValue","value":105,"unitCode":"GRM"},"award":["Red Dot Award: Design Concept 2022","Vietedu Awards 2025 Best Teacher's Pick","Kids Judge Bett 2026 Best Supported Coding Tool"]}
 </script>
@@ -29,10 +29,20 @@
 <body>
 <header>
   <a class="logo" href="#top">RoBico</a>
-  <nav aria-label="Page menu"><a href="#features">Features</a><a href="#unplugged">Unplugged</a><a href="#cleverblocks">CleverBlocks</a><a href="#app">App &amp; Code</a><a href="#curriculum">Curriculum</a><a href="#spec">Specs</a><a href="#package">Packages</a></nav>
+  <button class="mbtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  <nav id="menu" aria-label="Page menu"><a href="#features">Features</a><a href="#unplugged">Unplugged</a><a href="#cleverblocks">CleverBlocks</a><a href="#app">App &amp; Code</a><a href="#curriculum">Curriculum</a><a href="#spec">Specs</a><a href="#package">Packages</a></nav>
   <div class="lang" role="navigation" aria-label="Language"><a href="https://robico.clevermate.kr/" lang="ko" hreflang="ko" aria-label="한국어">KO</a><a href="https://robico.clevermate.kr/en/" lang="en" hreflang="en" aria-label="English" aria-current=page>EN</a><a href="https://robico.clevermate.kr/vn/" lang="vi" hreflang="vi" aria-label="Tiếng Việt">VI</a></div>
   <a class="wiki" href="https://marusysedu.gitbook.io/robico-wiki/robico-wiki-en">RoBico Wiki</a>
 </header>
+<script>
+(function(){var h=document.querySelector('header'),b=h.querySelector('.mbtn'),n=document.getElementById('menu');
+function s(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+h.classList.add('js');b.addEventListener('click',function(){s(!h.classList.contains('open'))});
+n.addEventListener('click',function(e){if(e.target.closest('a'))s(false)});
+document.addEventListener('click',function(e){if(!h.contains(e.target))s(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){s(false);b.focus()}});
+})();
+</script>
 
 <main id="top">
 <section class="hero">

@@ -87,3 +87,19 @@ footer .logo,footer a{color:#dfe7ea}footer nav{display:grid;align-content:start}
 @media(max-width:380px){.wiki{padding-inline:12px;font-size:15px}.lang a{min-width:32px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .lv{margin:20px 0}.lv li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:2px 12px;padding:10px 0;border-bottom:1px solid #c9d6d9}@media(max-width:560px){.lv li{grid-template-columns:minmax(0,1fr)}}
+/* 900px 이하: 메뉴 버튼을 눌러 전체 메뉴를 편다. 스크립트가 꺼져 있으면 옆으로 미는 메뉴로 남는다. */
+.mbtn{display:none}
+@media(max-width:900px){
+ html header.js{flex-wrap:nowrap;padding-block:8px}
+ .js .mbtn{order:4;flex:none;display:grid;place-items:center;width:44px;height:44px;margin-left:4px;margin-right:-10px;padding:0;border:0;border-radius:12px;background:none;color:var(--ink);cursor:pointer}
+ .mbtn:focus-visible{outline:3px solid var(--teal);outline-offset:-3px}
+ .mbtn span,.mbtn span::before,.mbtn span::after{display:block;width:24px;height:3px;border-radius:2px;background:currentColor;content:""}
+ .mbtn span{position:relative}.mbtn span::before,.mbtn span::after{position:absolute;left:0}.mbtn span::before{top:-8px}.mbtn span::after{top:8px}
+ .open .mbtn span{background:none}.open .mbtn span::before{top:0;transform:rotate(45deg)}.open .mbtn span::after{top:0;transform:rotate(-45deg)}
+ html header.js nav{display:none;position:absolute;left:0;right:0;top:100%;margin:0;padding:4px max(5vw,18px) 18px;background:var(--sky);box-shadow:0 14px 20px -14px rgb(47 55 67/.45);max-height:calc(100vh - 60px);overflow-y:auto}
+ html header.js.open nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+ html header.js nav a{padding:12px 0;border-bottom:1px solid rgb(47 55 67/.18);font-size:17px}
+ html{scroll-padding-top:72px}
+}
+@media(max-width:480px){html .js .logo{font-size:21px}html .js .lang a{min-width:30px;padding-inline:4px;font-size:14px;text-align:center}html .js .lang~.wiki{margin-left:6px;padding-inline:10px;font-size:14px}}
+@media(max-width:350px){html .js .logo{font-size:18px}html .js .lang a{min-width:26px;padding-inline:2px;font-size:13px}html .js .lang~.wiki{margin-left:4px;padding-inline:8px;font-size:13px}html .js .mbtn{margin-left:0;width:40px}}
