@@ -61,7 +61,7 @@ dt{color:var(--soft)}dd{font-size:20px;font-weight:800;line-height:1.4}
 .awards li{font-size:20px;font-weight:800}.awards b{display:block;color:var(--teal)}.awards span{display:block;font-size:16px;font-weight:400}
 .progs figure{display:flex;flex-direction:column}.progs img{height:auto}.prop{margin-top:auto;padding-top:14px}
 #package .act{max-width:none}
-.packs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 28px}.packs article{grid-column:span 2;grid-row:span 4;margin-bottom:44px}.packs article:nth-child(-n+2){grid-column:span 3}
+.packs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 28px}.packs article{grid-column:span 2;grid-row:span 4;margin-bottom:44px}
 .packs article{border-top:4px solid var(--ink);padding-top:18px;display:grid;grid-template-rows:subgrid;align-content:start}
 .packs p{margin-top:12px}.packs .buy{margin-top:auto;padding-top:14px}.s2b{color:var(--soft);font-size:15px}
 footer{background:var(--ink);color:#dfe7ea;padding-block:44px;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:28px;font-size:16px}
@@ -73,7 +73,7 @@ footer .logo,footer a{color:#dfe7ea}footer nav{display:grid;align-content:start}
 }
 @media(max-width:640px){
  #package .act a{flex:1 1 100%;text-align:center;justify-content:center}
- header{flex-wrap:wrap;gap:0;padding-top:8px}.wiki{margin-left:auto}header nav{order:3;flex:0 0 100%;margin:0 -10px}header nav a{padding-block:11px}html{scroll-padding-top:112px}.three,.awards,footer{grid-template-columns:minmax(0,1fr)}.packs{grid-template-columns:minmax(0,1fr);gap:36px}.packs article,.packs article:nth-child(-n+2){display:block;grid-column:auto;grid-row:auto;margin-bottom:0}
+ header{flex-wrap:wrap;gap:0;padding-top:8px}.wiki{margin-left:auto}header nav{order:3;flex:0 0 100%;margin:0 -10px}header nav a{padding-block:11px}html{scroll-padding-top:112px}.three,.awards,footer{grid-template-columns:minmax(0,1fr)}.packs{grid-template-columns:minmax(0,1fr);gap:36px}.packs article{display:block;grid-column:auto;grid-row:auto;margin-bottom:0}
  .four{gap:22px 14px}.four h3{font-size:18px}.four figcaption{font-size:16px}
  .stack thead{display:none}.stack tr{display:block;padding:16px 18px;border-bottom:1px solid #efd2dd}.stack tbody th,.stack td{display:block;border:0;padding:3px 0}
  .stack td::before{content:attr(data-l) ": ";color:var(--soft)}
