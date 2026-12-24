@@ -58,7 +58,6 @@ li:first-child .bk img{width:calc(var(--w)*1.7)}
 .s2b,.note{color:var(--soft);font-size:15px}.sets .more{margin-top:auto;padding-top:14px}
 .s2b a{display:inline-block;padding-block:3px}
 #addon .two>img{width:100%;max-width:520px;margin-inline:auto}
-#robots{margin-top:clamp(56px,7vw,96px);scroll-margin-top:110px}.duo{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,5vw,72px)}.duo img{max-width:480px;mix-blend-mode:normal}
 .after{margin-top:32px}
 dl{border-top:2px solid var(--ink);margin-top:10px}dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
 dt{color:var(--soft)}dd{font-weight:600}.note{margin-top:18px}
@@ -66,7 +65,7 @@ dt{color:var(--soft)}dd{font-weight:600}.note{margin-top:18px}
 footer{background:var(--navy);color:#d9e0f2;padding-block:48px;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:28px;font-size:16px}
 footer img{width:190px;margin-bottom:16px}footer a{color:#d9e0f2}footer nav{display:grid;align-content:start}footer nav a{padding:6px 0;font-weight:400}
 @media(max-width:1240px){header{flex-wrap:wrap;gap:0;padding-top:8px}.lang{margin-left:auto}.wiki{margin-left:14px}header nav{order:3;flex:0 0 100%;margin:0 -10px}header nav a{padding-block:11px}html{scroll-padding-top:116px}}
-@media(max-width:900px){.hero,.two,.mag,.prog{grid-template-columns:minmax(0,1fr)}.hero>img{max-height:440px}.blk,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.sets,.duo{grid-template-columns:minmax(0,1fr);max-width:560px}.prog>div{order:-1}}
+@media(max-width:900px){.hero,.two,.mag,.prog{grid-template-columns:minmax(0,1fr)}.hero>img{max-height:440px}.blk,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.sets{grid-template-columns:minmax(0,1fr);max-width:560px}.prog>div{order:-1}}
 @media(max-width:640px){.logo img{width:142px}.wiki{display:none}.hero>img{max-height:380px}.blk{gap:34px 20px}.pic{height:84px;gap:6px}.pic img{height:56px}.blk li:first-child .pic img{height:84px}.prog ol{--w:104px}.prog ol li{gap:12px}.steps{gap:26px 20px}footer{grid-template-columns:minmax(0,1fr)}.cta{width:100%;justify-content:center;text-align:center}}
 @media(max-width:380px){.logo img{width:124px}.prog ol{--w:92px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
