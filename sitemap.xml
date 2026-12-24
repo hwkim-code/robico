@@ -1,4 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://robico.clevermate.kr/</loc><lastmod>2026-12-24</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://robico.clevermate.kr/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robico.clevermate.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robico.clevermate.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robico.clevermate.kr/vn/"/>
+  </url>
+  <url>
+    <loc>https://robico.clevermate.kr/en/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robico.clevermate.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robico.clevermate.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robico.clevermate.kr/vn/"/>
+  </url>
+  <url>
+    <loc>https://robico.clevermate.kr/vn/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robico.clevermate.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robico.clevermate.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robico.clevermate.kr/vn/"/>
+  </url>
 </urlset>
