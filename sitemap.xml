@@ -25,4 +25,25 @@
     <loc>https://robico.clevermate.kr/smartrobico/</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
+  <url>
+    <loc>https://robico.clevermate.kr/cleverblocks/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robico.clevermate.kr/cleverblocks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robico.clevermate.kr/cleverblocks/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robico.clevermate.kr/cleverblocks/vn/"/>
+  </url>
+  <url>
+    <loc>https://robico.clevermate.kr/cleverblocks/en/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robico.clevermate.kr/cleverblocks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robico.clevermate.kr/cleverblocks/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robico.clevermate.kr/cleverblocks/vn/"/>
+  </url>
+  <url>
+    <loc>https://robico.clevermate.kr/cleverblocks/vn/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robico.clevermate.kr/cleverblocks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robico.clevermate.kr/cleverblocks/en/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robico.clevermate.kr/cleverblocks/vn/"/>
+  </url>
 </urlset>
