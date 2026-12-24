@@ -1,5 +1,5 @@
 /* 색은 클레버블록 상자에서 가져왔다. 바탕은 paper, blue, yellow 세 가지, 짙은 남색은 첫 화면과 아래쪽, coral은 주요 버튼에만 쓴다. */
-:root{color-scheme:light;--paper:#fbfcfe;--blue:#e2f2f8;--yellow:#fdeebb;--navy:#00003e;--ink:#1f2348;--soft:#565b7c;--link:#0b6f94;--coral:#d63d38;--line:#c6d3e2}
+:root{color-scheme:light;--paper:#fbfcfe;--blue:#e2f2f8;--yellow:#fdeebb;--navy:#00003e;--ink:#1f2348;--soft:#50557a;--link:#0b6f94;--coral:#d63d38;--line:#c6d3e2}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
@@ -57,6 +57,7 @@ li:first-child .bk img{width:calc(var(--w)*1.7)}
 .sets article{display:flex;flex-direction:column}.sets img{width:100%;margin-bottom:18px;mix-blend-mode:multiply}
 .s2b,.note{color:var(--soft);font-size:15px}.sets .more{margin-top:auto;padding-top:14px}
 .s2b a{display:inline-block;padding-block:3px}
+#addon .two>img{width:100%;max-width:520px;margin-inline:auto}
 .after{margin-top:32px}
 dl{border-top:2px solid var(--ink);margin-top:10px}dl div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
 dt{color:var(--soft)}dd{font-weight:600}.note{margin-top:18px}
