@@ -67,5 +67,6 @@ footer img{width:190px;margin-bottom:16px}footer a{color:#d9e0f2}footer nav{disp
 @media(max-width:1240px){header{flex-wrap:wrap;gap:0;padding-top:8px}.lang{margin-left:auto}.wiki{margin-left:14px}header nav{order:3;flex:0 0 100%;margin:0 -10px}header nav a{padding-block:11px}html{scroll-padding-top:116px}}
 @media(max-width:900px){.hero,.two,.mag,.prog{grid-template-columns:minmax(0,1fr)}.hero>img{max-height:440px}.blk,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.sets{grid-template-columns:minmax(0,1fr);max-width:560px}.prog>div{order:-1}}
 @media(max-width:640px){.logo img{width:142px}.wiki{display:none}.hero>img{max-height:380px}.blk{gap:34px 20px}.pic{height:84px;gap:6px}.pic img{height:56px}.blk li:first-child .pic img{height:84px}.prog ol{--w:104px}.prog ol li{gap:12px}.steps{gap:26px 20px}footer{grid-template-columns:minmax(0,1fr)}.cta{width:100%;justify-content:center;text-align:center}}
+@media(max-width:720px){header{position:static;padding-bottom:8px}header nav{flex-wrap:wrap;overflow-x:visible}header nav a{padding:11px 10px}html{scroll-padding-top:12px}}
 @media(max-width:380px){.logo img{width:124px}.prog ol{--w:92px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
