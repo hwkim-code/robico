@@ -76,6 +76,7 @@ footer .logo,footer a{color:#dfe7ea}footer nav{display:grid;align-content:start}
  .hero img{max-width:min(460px,100%);margin-inline:auto}
 }
 @media(max-width:640px){
+ .hero .act a{flex:1 1 auto;justify-content:center;padding-inline:12px}.hero .act .cta{flex-basis:100%}
  #package .act a{flex:1 1 100%;text-align:center;justify-content:center}
  header{flex-wrap:wrap;gap:0;padding-top:8px}.wiki{margin-left:auto}.lang{margin-left:auto}.lang~.wiki{margin-left:8px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}header nav{order:3;flex:0 0 100%;margin:0 -10px}header nav a{padding-block:11px}html{scroll-padding-top:112px}.three,.awards,footer{grid-template-columns:minmax(0,1fr)}.packs{grid-template-columns:minmax(0,1fr);gap:36px}.packs article{display:block;grid-column:auto;grid-row:auto;margin-bottom:0}
  .four{gap:22px 14px}.four h3{font-size:18px}.four figcaption{font-size:16px}
