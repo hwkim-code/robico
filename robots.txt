@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://robico.clevermate.kr/sitemap.xml
